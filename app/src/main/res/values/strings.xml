@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Sonivra</string>
+    <string name="brand_wordmark">SONIVRA</string>
+    <string name="brand_tagline">Pure Offline Audio &amp; Cinema</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_music">Music</string>
+    <string name="nav_videos">Videos</string>
+    <string name="nav_library">Library</string>
+
+    <!-- Actions & Accessibility -->
+    <string name="cd_sonivra_logo">Sonivra logo</string>
+    <string name="cd_search">Search local media</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_play">Play</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_next">Next track</string>
+    <string name="cd_previous">Previous track</string>
+    <string name="cd_shuffle">Toggle shuffle</string>
+    <string name="cd_repeat">Cycle repeat mode</string>
+    <string name="cd_favorite">Toggle favourite</string>
+    <string name="cd_queue">Open playback queue</string>
+    <string name="cd_equalizer">Open audio equalizer</string>
+    <string name="cd_lyrics">Open lyrics</string>
+    <string name="cd_visualizer">Open music visualizer</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_sleep_timer">Sleep timer</string>
+    <string name="cd_album_art">Album artwork</string>
+    <string name="cd_video_thumbnail">Video thumbnail</string>
+
+    <!-- Sections -->
+    <string name="section_continue_listening">Continue Listening</string>
+    <string name="section_recently_played">Recently Played</string>
+    <string name="section_quick_access">Quick Access</string>
+    <string name="section_recently_added">Recently Added</string>
+    <string name="section_music_collection">Music Collection</string>
+    <string name="section_video_collection">Video Collection</string>
+    <string name="section_most_played">Most Played</string>
+
+    <!-- Empty States & Demo -->
+    <string name="demo_mode_badge">DEMO PREVIEW</string>
+    <string name="empty_music_title">No Local Music Discovered Yet</string>
+    <string name="empty_music_subtitle">Scan your device audio library, import local tracks, or load the interactive Demo Preview to experience Sonivra immediately.</string>
+    <string name="empty_video_title">No Local Videos Imported Yet</string>
+    <string name="empty_video_subtitle">Import local videos with the system picker or load the interactive Demo Preview to test cinema playback.</string>
+    <string name="action_scan_music">Scan Device Music</string>
+    <string name="action_import_audio">Import Audio Files</string>
+    <string name="action_import_video">Import Local Videos</string>
+    <string name="action_load_demo">Load Demo Preview</string>
+    <string name="action_clear_demo">Hide Demo Preview</string>
+</resources>

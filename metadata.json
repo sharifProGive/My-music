@@ -1,0 +1,6 @@
+{
+  "name": "Sonivra",
+  "description": "Premium offline-first Music and Video Player with AMOLED dark aesthetics, Media3 playback, real-time audio visualizer, equalizer, synced lyrics, and local library management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
